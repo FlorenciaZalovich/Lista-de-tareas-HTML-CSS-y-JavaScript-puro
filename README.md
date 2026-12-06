@@ -34,7 +34,7 @@ lista-de-tareas/
 
 ## Cómo ejecutarlo
 
-1. Clonar el repositorio: `git clone https://github.com/FlorenciaZalovich/lista-de-tareas.git`
+1. Clonar el repositorio: `git clone https://github.com/FlorenciaZalovich/Lista-de-tareas-HTML-CSS-y-JavaScript-puro.git`
 2. Abrir `index.html` en el navegador. No hace falta instalar nada.
 
 ## Decisiones técnicas
