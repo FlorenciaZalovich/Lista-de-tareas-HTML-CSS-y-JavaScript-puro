@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de tareas</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main class="contenedor">
+      <header>
+        <h1>Lista de tareas</h1>
+        <p class="subtitulo">Anotá, completá y eliminá tus pendientes.</p>
+      </header>
+
+      <form id="formulario" class="formulario">
+        <label for="nueva-tarea" class="sr-only">Nueva tarea</label>
+        <input
+          type="text"
+          id="nueva-tarea"
+          placeholder="Escribí una tarea..."
+          maxlength="120"
+          required
+          autocomplete="off"
+        >
+        <button type="submit">Agregar</button>
+      </form>
+
+      <p id="mensaje" class="mensaje" role="status" aria-live="polite"></p>
+
+      <div class="filtros" role="group" aria-label="Filtrar tareas">
+        <button class="filtro activo" data-filtro="todas">Todas</button>
+        <button class="filtro" data-filtro="pendientes">Pendientes</button>
+        <button class="filtro" data-filtro="completadas">Completadas</button>
+      </div>
+
+      <ul id="lista" class="lista"></ul>
+
+      <footer class="pie">
+        <span id="contador">0 tareas</span>
+        <button id="limpiar" type="button" class="secundario">Borrar completadas</button>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
